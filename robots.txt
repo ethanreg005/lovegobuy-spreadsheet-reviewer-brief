@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ethanreg005.github.io/lovegobuy-spreadsheet-reviewer-brief/sitemap.xml
